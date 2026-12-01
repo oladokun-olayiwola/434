@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aether Studio | Modern Digital Design &amp; Engineering</title>
+  <!-- Load Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-wrapper" aria-label="Primary Navigation">
+        <!-- Brand Logo -->
+        <a href="#" class="brand">
+          <span class="brand-mark" aria-hidden="true">A</span>
+          <span>Aether<span class="brand-dot">.</span></span>
+        </a>
+
+        <!-- Pure CSS Mobile Menu Toggle -->
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+        <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </label>
+
+        <!-- Navigation Links -->
+        <div class="nav-menu">
+          <a href="#features" class="nav-link">Features</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#contact" class="nav-link">Contact</a>
+          <a href="#contact" class="btn btn-dark">Get Started</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-badge">
+          <span class="hero-badge-dot" aria-hidden="true"></span>
+          <span>Pure Semantic HTML5 &amp; Modern CSS</span>
+        </div>
+
+        <h1 class="hero-title">
+          Design &amp; build digital products that <span class="text-gradient">scale effortlessly</span>.
+        </h1>
+
+        <p class="hero-description">
+          We partner with ambitious teams to craft clean interfaces, resilient architectures, and fast user experiences across every screen size.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            Start a Project
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+          <a href="#features" class="btn btn-secondary">Explore Features</a>
+        </div>
+
+        <!-- Visual Showcase Frame -->
+        <figure class="hero-showcase">
+          <img
+            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=80"
+            alt="Minimalist digital studio desk with laptop displaying interface design"
+            onerror="this.onerror=null;this.src='https://placehold.co/1200x560/e2e8f0/1e293b?text=Aether+Digital+Studio';"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3-Column Responsive CSS Grid Features Section -->
+    <section id="features" class="section">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow">Core Capabilities</span>
+          <h2 class="section-title">Everything you need to launch with confidence</h2>
+          <p class="section-subtitle">
+            Engineered with zero bloat, crisp typography, and responsive layouts that adapt smoothly from mobile phones to widescreen displays.
+          </p>
+        </header>
+
+        <div class="features-grid">
+          <!-- Feature 1 -->
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Instant Load Performance</h3>
+            <p class="feature-text">
+              Zero external JavaScript bundles or heavy CSS frameworks. Clean, semantic markup renders instantaneously on any connection speed.
+            </p>
+          </article>
+
+          <!-- Feature 2 -->
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Tokenized CSS Architecture</h3>
+            <p class="feature-text">
+              Built around centralized CSS custom properties for colors, radii, shadows, and spacing—making theme updates effortless and consistent.
+            </p>
+          </article>
+
+          <!-- Feature 3 -->
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 1.5H8.25A2.25 2.25 0 006 3.75v16.5a2.25 2.25 0 002.25 2.25h7.5A2.25 2.25 0 0018 20.25V3.75a2.25 2.25 0 00-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Fluid Responsive Layouts</h3>
+            <p class="feature-text">
+              Modern CSS Grid, Flexbox, and fluid typography ensure every card, button, and form field feels natural on touch and desktop devices alike.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-content">
+            <span class="eyebrow">About Aether Studio</span>
+            <h2 class="section-title">Craftsmanship rooted in clarity and simplicity</h2>
+            <p class="about-paragraph">
+              Great digital products don't rely on unnecessary complexity. At Aether Studio, we focus on clear visual hierarchy, accessible semantic HTML, and thoughtful micro-interactions that guide users naturally.
+            </p>
+            <p class="about-paragraph">
+              Every system we design is structured with maintainable design tokens so your brand scales cleanly across new pages and product features.
+            </p>
+
+            <div class="stats-row">
+              <div>
+                <span class="stat-value">100%</span>
+                <span class="stat-label">Pure HTML &amp; CSS</span>
+              </div>
+              <div>
+                <span class="stat-value">&lt;50ms</span>
+                <span class="stat-label">First Paint</span>
+              </div>
+              <div>
+                <span class="stat-value">99.9%</span>
+                <span class="stat-label">Accessibility Score</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="about-card" aria-label="Our Design Principles">
+            <ul class="principle-list">
+              <li class="principle-item">
+                <span class="principle-check" aria-hidden="true">&#10003;</span>
+                <div>
+                  <h3>Semantic Structure First</h3>
+                  <p>Proper landmarks, headings, and labels improve SEO and screen-reader navigation out of the box.</p>
+                </div>
+              </li>
+              <li class="principle-item">
+                <span class="principle-check" aria-hidden="true">&#10003;</span>
+                <div>
+                  <h3>CSS Custom Properties</h3>
+                  <p>Global variables control palette, elevation, and spacing from a single source of truth.</p>
+                </div>
+              </li>
+              <li class="principle-item">
+                <span class="principle-check" aria-hidden="true">&#10003;</span>
+                <div>
+                  <h3>Tactile Focus &amp; Hover States</h3>
+                  <p>Smooth cubic-bezier transitions and high-contrast focus rings reward keyboard and pointer users.</p>
+                </div>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Styled Contact Form Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow">Get In Touch</span>
+          <h2 class="section-title">Let's build something remarkable together</h2>
+          <p class="section-subtitle">
+            Have a project in mind? Fill out the form below and our team will respond within one business day.
+          </p>
+        </header>
+
+        <div class="contact-wrapper">
+          <form class="contact-form" action="#contact" method="get">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="full-name" class="form-label">Full Name</label>
+                <input
+                  type="text"
+                  id="full-name"
+                  name="name"
+                  class="form-control"
+                  placeholder="Ada Lovelace"
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="email-address" class="form-label">Email Address</label>
+                <input
+                  type="email"
+                  id="email-address"
+                  name="email"
+                  class="form-control"
+                  placeholder="ada@example.com"
+                  required
+                >
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject" class="form-label">Project Type</label>
+              <select id="subject" name="subject" class="form-control">
+                <option value="web-design">Website Design &amp; Build</option>
+                <option value="design-system">CSS Design System</option>
+                <option value="performance">Performance Audit</option>
+                <option value="other">Other Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Project Details</label>
+              <textarea
+                id="message"
+                name="message"
+                class="form-control"
+                placeholder="Tell us about your timeline, goals, and vision..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="#" class="brand footer-brand">
+            <span class="brand-mark" aria-hidden="true">A</span>
+            <span>Aether<span class="brand-dot">.</span></span>
+          </a>
+          <p class="footer-tagline">Modern digital design crafted with semantic HTML5 &amp; pure CSS.</p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer Navigation">
+          <a href="#features">Features</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a href="#">Back to Top &uarr;</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Aether Studio. All rights reserved.</p>
+        <p>Built with pure HTML5 &amp; CSS3 — Zero dependencies.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Validator</title>
+  <style>
+    body {
+      color: red;
+      font-family: 'Courier New', Courier, monospace;
+      background-color: #f0e6e6;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      margin-top: 100px;
+    }
+    input, div {
+      display: block;
+      margin-bottom: 12px;
+    }
+    input {
+      padding: 8px;
+      width: 240px;
+      font-family: inherit;
+    }
+    label {
+      color: #8e3434;
+      font-style: italic;
+      font-weight: bold;
+      margin-bottom: 4px;
+    }
+    button {
+      width: 150px;
+      height: 40px;
+      cursor: pointer;
+      font-family: inherit;
+      font-weight: bold;
+    }
+    #message {
+      max-width: 260px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <section>
+    <h2>Form Validator</h2>
+  </section>
+  <section>
+    <form id="validatorForm" novalidate>
+      <div>
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name" placeholder="Input your name">
+      </div>
+      <div>
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" placeholder="Input your email">
+      </div>
+      <div>
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password" placeholder="Input your password">
+      </div>
+      <div>
+        <button type="submit">Submit</button>
+      </div>
+    </form>
+    <p id="message"></p>
+  </section>
+
+  <script>
+    const nameRegex = /^[a-zA-Z\s]+$/;
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const passwordRegex = /^[a-zA-Z0-9]+$/;
+
+    const form = document.getElementById("validatorForm");
+    const nameInput = document.getElementById("name");
+    const emailInput = document.getElementById("email");
+    const passwordInput = document.getElementById("password");
+    const message = document.getElementById("message");
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      message.style.color = "red";
+
+      const nameVal = nameInput.value.trim();
+      const emailVal = emailInput.value.trim();
+      const passwordVal = passwordInput.value;
+
+      if (!nameRegex.test(nameVal)) {
+        message.textContent = ("Invalid name: Name must contain alphabets only.");
+        return;
+      }
+
+      if (!emailRegex.test(emailVal) || emailVal.length <= 10) {
+        message.textContent = "Invalid email: Must be a valid email address longer than 10 characters.";
+        return;
+      }
+
+      if (!passwordRegex.test(passwordVal) || passwordVal.length <= 10) {
+        message.textContent = "Invalid password: Must contain only letters/numbers and be longer than 10 characters.";
+        return;
+      }
+
+      message.style.color = "green";
+      message.textContent = "Form submitted successfully!";
+    });
+  </script>
+</body>
+</html>

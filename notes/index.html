@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Note taker</title>
+  <style>
+    body {
+      background-color: #aacdb7;
+      color: #043f1a;
+      font-family: sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 100px;
+    }
+    textarea {
+      width: 300px;
+      height: 150px;
+      padding: 10px;
+      font-family: inherit;
+      display: block;
+      margin-bottom: 10px;
+    }
+    p {
+      width: 300px;
+      white-space: pre-wrap;
+      overflow-wrap: break-word;
+    }
+    button {
+      padding: 6px 12px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <section>
+    <h2>Quick Note Taker</h2>
+    <p id="typedNote"></p>
+    <textarea name="notes" id="notes" placeholder="Start typing your note..."></textarea>
+    <button type="button" id="clearBtn">Clear Note</button>
+    <p id="message"></p>
+  </section>
+
+  <script>
+    const STORAGE_KEY = "userNote";
+    const message = document.getElementById("message");
+    const notes = document.getElementById("notes");
+    const typedNote = document.getElementById("typedNote");
+    const clearBtn = document.getElementById("clearBtn");
+
+    const savedNote = localStorage.getItem(STORAGE_KEY);
+    if (savedNote) {
+      typedNote.textContent = savedNote;
+      notes.value = savedNote;
+      message.textContent = "Loaded saved note.";
+    }
+
+    notes.addEventListener("input", () => {
+      localStorage.setItem(STORAGE_KEY, notes.value);
+      typedNote.textContent = notes.value;
+      message.textContent = "Note saved!";
+    });
+
+    clearBtn.addEventListener("click", () => {
+      localStorage.removeItem(STORAGE_KEY);
+      notes.value = "";
+      typedNote.textContent = "";
+      message.textContent = "Note cleared.";
+    });
+  </script>
+</body>
+</html>

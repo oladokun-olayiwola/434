@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leap year verifier</title>
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 100px;
+      margin: 0;
+      color: #4130db;
+      background-color: #e8ddfc;
+      font-family: sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <section>
+    <h2>Leap year checker</h2>
+    <form id="yearchecker">
+      <input type="text" name="year" id="year" placeholder="Enter a year">
+      <button type="submit">Check</button>
+    </form>
+    <p id="message"></p>
+  </section>
+
+  <script>
+    const form = document.getElementById("yearchecker");
+    const input = document.getElementById("year");
+    const message = document.getElementById("message");
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const inputVal = input.value.trim();
+      const yearNum = Number(inputVal);
+
+      if (inputVal === "" || !Number.isInteger(yearNum) || yearNum < 0) {
+        message.textContent = "Year must be a natural number (0 or greater).";
+        return;
+      }
+
+      const isLeapYear = (yearNum % 4 === 0 && yearNum % 100 !== 0) || yearNum % 400 === 0;
+
+      if (isLeapYear) {
+        message.textContent = `Year ${yearNum} is a leap year.`;
+      } else {
+        message.textContent = `Year ${yearNum} is not a leap year.`;
+      }
+    });
+  </script>
+</body>
+</html>
